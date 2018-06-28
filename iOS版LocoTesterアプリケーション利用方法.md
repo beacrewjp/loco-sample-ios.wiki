@@ -129,7 +129,7 @@ E-MAIL：support@beacrew.jp
 
 ### アプリケーションを利用する場合
 
-iOS,Androidの各ストアにて、BLE Scanner, Beacon Simulator等のビーコンシミュレーターアプリをダウンロードし  
+iOS,Androidの各ストアにて、BLE Scanner, Beacon Simulator等のビーコンシミュレーターアプリをダウンロードし
 UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行なってください。
 
 ## アプリケーション起動
