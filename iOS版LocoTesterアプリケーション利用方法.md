@@ -19,7 +19,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 1. メニューよりAppsを選択し、画面内のCreateボタンをクリック
 2. NAME（アプリケーション名）を入力
 3. PLAN（プラン）を選択
-4. BUNDLE ID (iOS:`jp.beacrew.LocoTester`, Android:`jp.beacrew.locotester`)を入力
+4. お客様のアプリで使用したい BUNDLE ID を入力
 5. 保存
 
 #### 画面入力例
@@ -136,8 +136,23 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
     // 以下"ENTER YOUR SDK SECRET"へ前段「SDK SECRETの取得」で取得した値を入力してください
     line15: static NSString *kSDKSecret = @"<ENTER YOUR SDK SECRET>";
 
+## 5.XcodeProjectの設定
 
-## 5.アプリケーション起動
+1. pod install を実行し、Cocoapodsによりプロジェクトにライブラリを組み込む。  
+ xcworkspaceファイルが生成されますので以降はこのファイルからプロジェクトを利用して下さい。  
+ （Cocoapodsについての詳細はLocoSDKのマニュアルを参照して下さい）  
+
+2. Bundle Identifier の変更  
+ Apps設定で指定した値にプロジェクト内の値を合わせます。  
+<img width="664" alt="2018-07-06 18 34 15" src="https://user-images.githubusercontent.com/19452145/42371825-87b0d7e8-814b-11e8-8013-6e91e05316a3.png">
+
+
+3. Team設定の変更  
+ プロジェクトの TARGETS > Signing 内の Team の設定をお客様契約のApple Developer Programのアカウントに変更します。  
+<img width="635" alt="2018-07-06 18 34 26" src="https://user-images.githubusercontent.com/19452145/42373195-31623dd8-814f-11e8-8d74-75e45ee43587.png">
+
+
+## 6.アプリケーション起動
 
 アプリケーションを実機にてビルドし、LocoTesterアプリケーションを起動します。
 ビーコン電波を拾うことで、捉えたビーコンの情報や設定したアクションなどがログ画面に表示されます。
