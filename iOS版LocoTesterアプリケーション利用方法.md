@@ -152,7 +152,7 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 3. 「Scan開始」ボタンをクリック。ビーコン電波をキャッチするとログが出力されます  
 ![img_1292](https://user-images.githubusercontent.com/3189751/42361532-f9f27ef0-8129-11e8-96ae-685aca6588a4.PNG)
 
-4. 「情報」ボタンをクリックすると、各種設定が閲覧可能です。  
+4. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
 ![img_1293](https://user-images.githubusercontent.com/3189751/42361533-fa1c73fe-8129-11e8-8ff1-ba20c2459804.PNG)
 
 ## その他
