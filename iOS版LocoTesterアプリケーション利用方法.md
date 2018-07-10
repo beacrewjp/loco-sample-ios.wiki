@@ -10,7 +10,8 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 2. ビーコンの準備を行う
 3. SDK SECRETを取得
 4. LocoTesterアプリケーションへSDK SECRETを設定
-5. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
+5. XcodeProjectの設定
+6. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
 
 ## アプリケーションを動作させる為の管理画面設定例
 
