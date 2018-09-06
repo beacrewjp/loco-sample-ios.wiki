@@ -1,3 +1,7 @@
+## iOS版LocoTutorialサンプルソースコード
+
+https://github.com/beacrewjp/loco-sample-ios/tree/master/LocoTutorial
+
 ## LocoTutorialアプリケーションとは?
 
 LocoTutorialアプリケーションは、検知したビーコンに合わせWebViewを利用し
